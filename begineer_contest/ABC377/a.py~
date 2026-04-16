@@ -1,0 +1,15 @@
+str = input()
+if(str[0] == 'A' and str[1] == 'B' and str[2] == 'C'):
+    print("Yes")
+elif(str[0] == 'A' and str[1] == 'B' and str[2] == 'C'):
+    print("Yes")
+elif(str[0] == 'A' and str[1] == 'B' and str[2] == 'C'):
+    print("Yes")
+elif(str[0] == 'A' and str[1] == 'B' and str[2] == 'C'):
+    print("Yes")
+elif(str[0] == 'A' and str[1] == 'B' and str[2] == 'C'):
+    print("Yes")
+elif(str[0] == 'A' and str[1] == 'B' and str[2] == 'C'):
+    print("Yes")
+else:
+    print("No")
